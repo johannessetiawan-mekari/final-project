@@ -15,7 +15,7 @@ export default function Input({ label, error, value, ...props }: InputProps) {
       <input 
         {...props} 
         value={sanitizedValue}
-        className={`px-3 py-2 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none transition text-blue-500 ${
+        className={`px-3 py-2 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none transition text-black ${
           error ? 'border-red-500 shadow-sm shadow-red-100' : 'border-gray-300'
         }`}
       />

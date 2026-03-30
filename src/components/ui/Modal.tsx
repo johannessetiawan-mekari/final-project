@@ -12,7 +12,7 @@ export default function Modal({ isOpen, onClose, title, children }: ModalProps) 
       <div className="bg-white rounded-xl shadow-2xl w-full max-w-md overflow-hidden">
         <div className="flex justify-between items-center p-6 border-b">
           <h3 className="text-xl font-bold text-blue-900">{title}</h3>
-          <button onClick={onClose} className="text-blue-400 hover:text-blue-600 text-2xl">&times;</button>
+          <button onClick={onClose} className="text-blue-400 hover:text-black text-2xl">&times;</button>
         </div>
         <div className="p-6">{children}</div>
       </div>
